@@ -10,9 +10,8 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'main',
-                    url: 'https://github.com/Mayur-2403/maven-lab.git',
-                    credentialsId: 'github-token'
+                git branch: 'main', url:'https://github.com/akashalternate/mavn.git',
+                credentialsId: 'github-token'
             }
         }
 
@@ -32,8 +31,9 @@ pipeline {
             steps {
                 sh 'mvn package'
             }
+        
+        
         }
-
         stage('Run Application') {
             steps {
                 sh 'mvn exec:java -Dexec.mainClass="com.example.app.App"'
