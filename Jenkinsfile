@@ -10,7 +10,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'main', url:'https://github.com/akashalternate/mavn.git',
+                git branch: 'main', url:'https://github.com/Mayur-2403/maven-lab.git',
                 credentialsId: 'github-token'
             }
         }
